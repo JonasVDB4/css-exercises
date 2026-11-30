@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.odd {
+  background-color: rgb(237, 173, 168);
+  color: black;
+  font-family: "Verdana", "Dejavu sans", sans-serif;
+}
+
+#evenB {
+  color: #2500f6;
+  font-size: 36px;
+}
+
+#evenG {
+  background-color: hsl(104, 92%, 77%);
+  font-weight: bold;
+}
+
+.large {
+  font-size: 24px;
+}
