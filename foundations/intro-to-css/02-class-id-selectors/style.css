@@ -5,6 +5,10 @@
   font-family: "Verdana", "Dejavu sans", sans-serif;
 }
 
+.large {
+  font-size: 24px;
+}
+
 #evenB {
   color: #2500f6;
   font-size: 36px;
@@ -13,8 +17,4 @@
 #evenG {
   background-color: hsl(104, 92%, 77%);
   font-weight: bold;
-}
-
-.large {
-  font-size: 24px;
 }
